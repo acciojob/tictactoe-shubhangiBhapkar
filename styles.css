@@ -1,1 +1,31 @@
 /*  your css code here. If applicable */
+input{
+	margin:10px;
+	padding:5px;
+	border-radius:3px;
+}
+#submit{
+	padding:5px;
+	width:200px;
+	background-color:white;
+	border-radius:3px;
+}
+.board{
+	display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 100px);
+  gap: 0px;
+	width:300px;
+	
+	
+}
+.board div{
+	
+	border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:lightpink;
+  
+  
+}
